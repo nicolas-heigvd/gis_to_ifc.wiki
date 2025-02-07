@@ -8,7 +8,8 @@ It relies on the IfcOpenShell Python package to manipulate data and write an IFC
 ### IFC specification and documentation
 [IFC Specifications Database](https://technical.buildingsmart.org/standards/ifc/ifc-schema-specifications/) (all schemas)    
 [IFC 4.3 ADD2 (official)](https://standards.buildingsmart.org/IFC/RELEASE/IFC4_3/)    
-[IFC 4.3 ADD2 (development)](https://ifc43-docs.standards.buildingsmart.org/)
+[IFC 4.3 ADD2 (development)](https://ifc43-docs.standards.buildingsmart.org/)    
+[About the IFC Header section](https://standards.buildingsmart.org/documents/Implementation/ImplementationGuide_IFCHeaderData_Version_1.0.2.pdf)    
 
 ### IfcOpenShell
 [IfcOpenShell Home page](https://ifcopenshell.org/)    
